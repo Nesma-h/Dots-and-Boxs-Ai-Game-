@@ -28,7 +28,7 @@ A premium, feature-rich implementation of the classic **Dots and Boxes** game. B
 
 ---
 
-# 🔧 Setup File (Project Structure)
+## 🔧 Setup File (Project Structure)
 ```text
 .
 ├── main.py
@@ -85,11 +85,11 @@ Transparent UI overlays
 Centered responsive board
 Clean animations
 
-# 🎛️ In-Game Controls
+## 🎛️ In-Game Controls
 Icon	Function
 🏠	Home – return to menu / restart
 ❓	Help – show instructions
 ❌	Exit – quit game
 
-# 📝 License
+## 📝 License
 This project is open-source and free for educational use.
